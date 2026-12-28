@@ -153,3 +153,9 @@ def test_dashboard_uses_database_records():
     assert dashboard.status_code == 200
     assert dashboard.json()["total_projects"] == 0
     assert dashboard.json()["completion_percentage"] == 0
+
+
+def test_health_checks_database_connection():
+    response = client.get("/api/health")
+    assert response.status_code == 200
+    assert response.json() == {"status": "ok", "database": "connected"}

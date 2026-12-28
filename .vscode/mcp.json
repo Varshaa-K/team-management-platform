@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "Neon": {
+      "type": "http",
+      "url": "https://mcp.neon.tech/mcp?readonly=true&secrets=none&category=branches&category=querying&category=schema&projectId=late-grass-38381212"
+    }
+  }
+}
